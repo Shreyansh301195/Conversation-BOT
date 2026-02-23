@@ -1,0 +1,5 @@
+bot_conversation/
+conversation_bot/
+*.pyc
+__pycache__/
+venv/
